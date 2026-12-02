@@ -3,13 +3,13 @@
  * Plugin Name:       Disable Flamingo Addressbook
  * Plugin URI:        https://wordpress.org/plugins/disable-flamingo-addressbook/
  * Description:       With this plugin activated, Flamingo will not add any data to its address book.
- * Version:           1.0
+ * Version:           1.1
  * Requires at least: 5.2
  * Author:            Christian Sabo
  * Author URI:        https://profiles.wordpress.org/pixelverbieger
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
- * Text Domain:       dfa
+ * Text Domain:       disable-flamingo-addressbook
  * Domain Path:       /languages
  *
  * Props to Christoph Schuessler,

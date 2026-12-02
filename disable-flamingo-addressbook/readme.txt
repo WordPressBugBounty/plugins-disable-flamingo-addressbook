@@ -2,9 +2,9 @@
 Contributors: pixelverbieger
 Tags: flamingo, contact form, cf7, address book
 Requires at least: 5.2
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 5.6
-Stable tag: 1.0
+Stable tag: 1.1
 License: GPLv2 or later
 
 With this plugin activated, Flamingo will not add any data to its address book.
@@ -47,6 +47,10 @@ To find the translation team for your locale, please visit [https://make.wordpre
 Special Thanks go to [Christoph Schuessler](https://wordpress.org/support/users/herrschuessler/).
 
 == Changelog =
+
+= 1.1 =
+* 2026-12-01
+* text domain update
 
 = 1.0 =
 * 2019-10-08
